@@ -132,13 +132,57 @@ button:hover {
   border: 1px solid #bee5eb;
 }
 
-.hidden {
-  display: none;
+.participants-section {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid #e6e6e6;
 }
 
-footer {
-  text-align: center;
-  margin-top: 30px;
-  padding: 20px;
-  color: #666;
+.participants-section h5 {
+    margin: 0 0 8px 0;
+    font-size: 0.95rem;
+    color: #1a237e;
 }
+
+.participants-list {
+    margin: 0;
+    padding-left: 0;
+    color: #333;
+    list-style: none;
+}
+
+.participant-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px dashed #ececec;
+}
+
+.participant-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.participant-remove {
+    background: transparent;
+    border: none;
+    color: #c62828;
+    font-size: 1.2rem;
+    cursor: pointer;
+    padding: 4px 6px;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+}
+
+.participant-remove:hover {
+    background-color: rgba(198, 40, 40, 0.1);
+}
+
+.no-participants {
+    margin: 0;
+    font-style: italic;
+    color: #666;
+}
+
